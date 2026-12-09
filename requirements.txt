@@ -3,10 +3,8 @@ numpy
 mediapipe
 pandas
 pyyaml
-re
 sanic
 matplotlib
-pandas
 jupyter
 fastapi
 uvicorn
