@@ -5,9 +5,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="73175f2c-32de-4de5-b308-bdd7a53c256d" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ml_framwork/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/ml_framwork/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/midterm_submission_sheet (1).ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/annotations/Martina_FlipTable.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/annotations/Martina_Pinch.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/annotations/Martina_Rotate.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/annotations/Martina_Spread.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/annotations/Martina_SwipeLeft.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/annotations/Martina_SwipeRight.txt" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/video/Martina_FlipTable.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/video/Martina_Pinch.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/video/Martina_Rotate.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/video/Martina_Spread.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/video/Martina_SwipeRight.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/video/Martina_Swipe_Left.mp4" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,61 +40,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.4839896601728193" />
-      <entry key="MS500" value="4.931728293985138" />
-      <entry key="S2" value="12.257835935235377" />
-      <entry key="S5" value="19.373134421159513" />
-      <entry key="S10" value="26.50484278913581" />
-      <entry key="S30" value="36.53746375813419" />
-      <entry key="S60" value="40.36821332699969" />
-      <entry key="M2" value="42.573845329232164" />
-      <entry key="M5" value="44.13189226583269" />
-      <entry key="M10" value="45.22402865416299" />
-      <entry key="M15" value="46.011615823025565" />
-      <entry key="M30" value="47.39412184537078" />
-      <entry key="H1" value="48.48371913685862" />
-      <entry key="H2" value="49.178226863468204" />
-      <entry key="H4" value="49.571692391052046" />
-      <entry key="D1" value="49.92605522981791" />
-      <entry key="W1" value="49.989371841874984" />
+      <entry key="MS100" value="1.4427935585329923" />
+      <entry key="MS500" value="4.453764622407128" />
+      <entry key="S2" value="10.00082724583381" />
+      <entry key="S5" value="12.634918885387378" />
+      <entry key="S10" value="13.744847994508557" />
+      <entry key="S30" value="14.925096466105726" />
+      <entry key="S60" value="20.50864313850538" />
+      <entry key="M2" value="37.90701690002306" />
+      <entry key="M5" value="68.19484033898692" />
+      <entry key="M10" value="85.8360625769221" />
+      <entry key="M15" value="93.28101959129266" />
+      <entry key="M30" value="102.04608709117136" />
+      <entry key="H1" value="107.16452637337932" />
+      <entry key="H2" value="109.97789737629331" />
+      <entry key="H4" value="111.46066702786314" />
+      <entry key="D1" value="112.73931153566272" />
+      <entry key="W1" value="112.96265476307076" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS500" value="1.837740780788832E-140" />
+      <entry key="S2" value="1.1643165298127699E-35" />
+      <entry key="S5" value="1.0627434213977076E-14" />
+      <entry key="S10" value="1.0308944763639516E-7" />
+      <entry key="S30" value="0.0046889046809448776" />
+      <entry key="S60" value="0.06847557725893864" />
+      <entry key="M2" value="0.2616783851580765" />
+      <entry key="M5" value="0.5849343696181626" />
+      <entry key="M10" value="0.7648100219127383" />
+      <entry key="M15" value="0.8363133834308091" />
+      <entry key="M30" value="0.914501713191839" />
+      <entry key="H1" value="0.9562958293288947" />
+      <entry key="H2" value="0.9779037934934572" />
+      <entry key="H4" value="0.9888901827268072" />
+      <entry key="D1" value="0.9981397337402239" />
+      <entry key="W1" value="0.9997340355599678" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4386163045899536" />
-      <entry key="MS500" value="4.874825171388134" />
-      <entry key="S2" value="11.939821561520388" />
-      <entry key="S5" value="18.944010649209883" />
-      <entry key="S10" value="26.12148222036854" />
-      <entry key="S30" value="36.33190018818245" />
-      <entry key="S60" value="40.25097534064116" />
-      <entry key="M2" value="42.511110954205364" />
-      <entry key="M5" value="44.10557378756751" />
-      <entry key="M10" value="45.21032153798362" />
-      <entry key="M15" value="46.00219082281877" />
-      <entry key="M30" value="47.38915241974578" />
-      <entry key="H1" value="48.48113265412029" />
-      <entry key="H2" value="49.176901178170006" />
-      <entry key="H4" value="49.571020360786214" />
-      <entry key="D1" value="49.92594184611832" />
-      <entry key="W1" value="49.98935560902001" />
+      <entry key="MS100" value="1.4033443254301643" />
+      <entry key="MS500" value="4.429312759824071" />
+      <entry key="S2" value="9.986907493613582" />
+      <entry key="S5" value="12.627835339984099" />
+      <entry key="S10" value="13.740984728566124" />
+      <entry key="S30" value="14.926971646074678" />
+      <entry key="S60" value="20.564649416222107" />
+      <entry key="M2" value="38.14430559991756" />
+      <entry key="M5" value="68.75709170015985" />
+      <entry key="M10" value="86.585565696832" />
+      <entry key="M15" value="94.1059184132516" />
+      <entry key="M30" value="102.9541033360009" />
+      <entry key="H1" value="108.11733107674479" />
+      <entry key="H2" value="110.95398362933364" />
+      <entry key="H4" value="112.44862892836873" />
+      <entry key="D1" value="113.7372937008832" />
+      <entry key="W1" value="113.96236621692063" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -93,23 +106,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
@@ -117,29 +130,6 @@
     </key>
   </component>
   <component name="RunManager">
-    <configuration default="true" type="DjangoTestsConfigurationType">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="TARGET" value="" />
-      <option name="SETTINGS_FILE" value="" />
-      <option name="CUSTOM_SETTINGS" value="false" />
-      <option name="USE_OPTIONS" value="false" />
-      <option name="OPTIONS" value="" />
-      <method v="2" />
-    </configuration>
     <configuration default="true" type="PythonConfigurationType" factoryName="Python">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
@@ -165,160 +155,6 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration default="true" type="Python.Celery" factoryName="Python.Celery.App">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="Python.Celery" factoryName="Python.Celery.Task">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="Python.DjangoTask">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="Python.FlaskServer">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="launchJavascriptDebuger" value="false" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="Tox" factoryName="Tox">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="docs" factoryName="Docutils task">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="docutils_input_file" value="" />
-      <option name="docutils_output_file" value="" />
-      <option name="docutils_params" value="" />
-      <option name="docutils_task" value="" />
-      <option name="docutils_open_in_browser" value="false" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="docs" factoryName="Sphinx task">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="docutils_input_file" value="" />
-      <option name="docutils_output_file" value="" />
-      <option name="docutils_params" value="" />
-      <option name="docutils_task" value="" />
-      <option name="docutils_open_in_browser" value="false" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="tests" factoryName="Autodetect">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="tests" factoryName="Doctests">
-      <module name="PythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="" />
-      <option name="CLASS_NAME" value="" />
-      <option name="METHOD_NAME" value="" />
-      <option name="FOLDER_NAME" value="" />
-      <option name="TEST_TYPE" value="TEST_SCRIPT" />
-      <option name="PATTERN" value="" />
-      <option name="USE_PATTERN" value="false" />
-      <method v="2" />
-    </configuration>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -339,6 +175,10 @@
       <workItem from="1795793031228" duration="1953000" />
       <workItem from="1796170756338" duration="11000" />
       <workItem from="1796804776288" duration="829000" />
+      <workItem from="1796824568518" duration="5634000" />
+      <workItem from="1797339737750" duration="738000" />
+      <workItem from="1797522427668" duration="264000" />
+      <workItem from="1797522884119" duration="473000" />
     </task>
     <servers />
   </component>
