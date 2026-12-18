@@ -5,22 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="73175f2c-32de-4de5-b308-bdd7a53c256d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/midterm_submission_sheet (1).ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/annotations/Martina_FlipTable.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/annotations/Martina_Pinch.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/annotations/Martina_Rotate.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/annotations/Martina_Spread.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/annotations/Martina_SwipeLeft.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/annotations/Martina_SwipeRight.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/annotations/Martina_SwipeLeft.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/annotations/Martina_SwipeRight.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/video/Martina_SwipeRight.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/midterm_submission_sheet (1).ipynb" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/video/Martina_FlipTable.mp4" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/video/Martina_Pinch.mp4" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/video/Martina_Rotate.mp4" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/video/Martina_Spread.mp4" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/video/Martina_SwipeRight.mp4" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/video/Martina_Swipe_Left.mp4" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,61 +30,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.4427935585329923" />
-      <entry key="MS500" value="4.453764622407128" />
-      <entry key="S2" value="10.00082724583381" />
-      <entry key="S5" value="12.634918885387378" />
-      <entry key="S10" value="13.744847994508557" />
-      <entry key="S30" value="14.925096466105726" />
-      <entry key="S60" value="20.50864313850538" />
-      <entry key="M2" value="37.90701690002306" />
-      <entry key="M5" value="68.19484033898692" />
-      <entry key="M10" value="85.8360625769221" />
-      <entry key="M15" value="93.28101959129266" />
-      <entry key="M30" value="102.04608709117136" />
-      <entry key="H1" value="107.16452637337932" />
-      <entry key="H2" value="109.97789737629331" />
-      <entry key="H4" value="111.46066702786314" />
-      <entry key="D1" value="112.73931153566272" />
-      <entry key="W1" value="112.96265476307076" />
+      <entry key="MS100" value="1.5071744825868514" />
+      <entry key="MS500" value="4.086694488841575" />
+      <entry key="S2" value="9.202525124916574" />
+      <entry key="S5" value="12.518221926515814" />
+      <entry key="S10" value="14.093778313879257" />
+      <entry key="S30" value="15.323322293521837" />
+      <entry key="S60" value="15.656189080538736" />
+      <entry key="M2" value="15.826857062981304" />
+      <entry key="M5" value="16.24962809525806" />
+      <entry key="M10" value="21.666700967867392" />
+      <entry key="M15" value="32.07740483775371" />
+      <entry key="M30" value="63.417289159237534" />
+      <entry key="H1" value="98.73455151863513" />
+      <entry key="H2" value="125.74490959740919" />
+      <entry key="H4" value="142.53378743704377" />
+      <entry key="D1" value="158.55166897361008" />
+      <entry key="W1" value="161.50213197789563" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.837740780788832E-140" />
-      <entry key="S2" value="1.1643165298127699E-35" />
-      <entry key="S5" value="1.0627434213977076E-14" />
-      <entry key="S10" value="1.0308944763639516E-7" />
-      <entry key="S30" value="0.0046889046809448776" />
-      <entry key="S60" value="0.06847557725893864" />
-      <entry key="M2" value="0.2616783851580765" />
-      <entry key="M5" value="0.5849343696181626" />
-      <entry key="M10" value="0.7648100219127383" />
-      <entry key="M15" value="0.8363133834308091" />
-      <entry key="M30" value="0.914501713191839" />
-      <entry key="H1" value="0.9562958293288947" />
-      <entry key="H2" value="0.9779037934934572" />
-      <entry key="H4" value="0.9888901827268072" />
-      <entry key="D1" value="0.9981397337402239" />
-      <entry key="W1" value="0.9997340355599678" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="8.315449306446553E-192" />
+      <entry key="S10" value="2.8836520779120556E-96" />
+      <entry key="S30" value="1.4233584590422546E-32" />
+      <entry key="S60" value="1.1930458746595838E-16" />
+      <entry key="M2" value="1.0922663936327908E-8" />
+      <entry key="M5" value="6.536291747090073E-4" />
+      <entry key="M10" value="0.025566172468889578" />
+      <entry key="M15" value="0.08678482849741377" />
+      <entry key="M30" value="0.2945926484103324" />
+      <entry key="H1" value="0.5427638974824425" />
+      <entry key="H2" value="0.736725116636077" />
+      <entry key="H4" value="0.8583269287608759" />
+      <entry key="D1" value="0.9748597127427869" />
+      <entry key="W1" value="0.996369221174895" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4033443254301643" />
-      <entry key="MS500" value="4.429312759824071" />
-      <entry key="S2" value="9.986907493613582" />
-      <entry key="S5" value="12.627835339984099" />
-      <entry key="S10" value="13.740984728566124" />
-      <entry key="S30" value="14.926971646074678" />
-      <entry key="S60" value="20.564649416222107" />
-      <entry key="M2" value="38.14430559991756" />
-      <entry key="M5" value="68.75709170015985" />
-      <entry key="M10" value="86.585565696832" />
-      <entry key="M15" value="94.1059184132516" />
-      <entry key="M30" value="102.9541033360009" />
-      <entry key="H1" value="108.11733107674479" />
-      <entry key="H2" value="110.95398362933364" />
-      <entry key="H4" value="112.44862892836873" />
-      <entry key="D1" value="113.7372937008832" />
-      <entry key="W1" value="113.96236621692063" />
+      <entry key="MS100" value="1.4727616679179985" />
+      <entry key="MS500" value="4.06585194814509" />
+      <entry key="S2" value="9.190382121584994" />
+      <entry key="S5" value="12.511600251891526" />
+      <entry key="S10" value="14.09005142116294" />
+      <entry key="S30" value="15.32197213472132" />
+      <entry key="S60" value="15.65549942547678" />
+      <entry key="M2" value="15.826508505491415" />
+      <entry key="M5" value="16.250110656764285" />
+      <entry key="M10" value="21.691653774988765" />
+      <entry key="M15" value="32.162910868249185" />
+      <entry key="M30" value="63.70971544473792" />
+      <entry key="H1" value="99.27528180363733" />
+      <entry key="H2" value="126.48023476441202" />
+      <entry key="H4" value="143.39129197665088" />
+      <entry key="D1" value="159.52637181122086" />
+      <entry key="W1" value="162.49847826217402" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -108,11 +98,12 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "deniz",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -159,8 +150,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-PY-263.8311.194" />
-        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-PY-263.9005.85" />
+        <option value="bundled-python-sdk-a73a50669f77-05d4fc6e3bdb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.9005.85" />
       </set>
     </attachedChunks>
   </component>
@@ -178,7 +169,8 @@
       <workItem from="1796824568518" duration="5634000" />
       <workItem from="1797339737750" duration="738000" />
       <workItem from="1797522427668" duration="264000" />
-      <workItem from="1797522884119" duration="473000" />
+      <workItem from="1797522884119" duration="1365000" />
+      <workItem from="1797554332147" duration="2001000" />
     </task>
     <servers />
   </component>
