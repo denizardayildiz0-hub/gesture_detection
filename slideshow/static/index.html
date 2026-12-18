@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    >
+
+    <title>Demo Slideshow</title>
+
+    <link rel="stylesheet" href="static/vendor/reveal/reset.css">
+    <link rel="stylesheet" href="static/vendor/reveal/reveal.css">
+
+    <style>
+      body.reveal-viewport {
+        background: #000;
+        color: #fff;
+      }
+
+      .reveal {
+        color: #fff;
+        font-size: 28px;
+      }
+
+      .reveal .controls {
+        color: #42affa;
+      }
+
+      .slide-image {
+        max-width: 100%;
+        max-height: 80vh;
+        display: block;
+        margin: 0 auto;
+        transition: transform 0.25s ease-in-out;
+      }
+
+      .caption {
+        margin-top: 0.5em;
+        font-size: 0.6em;
+        text-align: center;
+        opacity: 0.75;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides" id="slides">
+        <!-- The content is generated from static/slides.csv with JavaScript -->
+      </div>
+    </div>
+
+    <script src="static/vendor/reveal/reveal.js"></script>
+
+    <!-- Custom logic for CSV & events -->
+    <script src="static/js/client.js"></script>
+  </body>
+</html>
